@@ -1,0 +1,6 @@
+{ "companies": [
+  { "name": "Acme", "ats": "greenhouse", "slug": "acme", "tags": ["saas"] },
+  { "name": "Beta", "ats": "lever", "slug": "beta", "tags": ["fintech"] },
+  { "name": "Gamma", "ats": "ashby", "slug": "gamma", "tags": ["ai"] },
+  { "name": "Gone", "ats": "greenhouse", "slug": "gone" }
+] }

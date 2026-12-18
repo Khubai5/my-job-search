@@ -1,0 +1,27 @@
+{
+  "totalCount": 873,
+  "jobs": [
+    {
+      "title": "React Developer (Fresher)",
+      "location": "Bengaluru, Karnataka",
+      "snippet": "&nbsp;...looking for a <b>React</b> fresher to join...",
+      "salary": "₹3,00,000 - ₹4,50,000 a year",
+      "source": "naukri.com",
+      "type": "Full-time",
+      "link": "https://jooble.org/desc/-1234567890123456789?ckey=react&rgn=-1&pos=1&elckey=99&p=1&age=5&relb=100&brelb=100&bscr=1&scr=1",
+      "company": "Gamma Labs",
+      "updated": "2026-12-14T00:00:00.0000000",
+      "id": -1234567890123456789
+    },
+    {
+      "title": "Old listing",
+      "location": "Chennai",
+      "snippet": "",
+      "link": "https://jooble.org/desc/555?ckey=x",
+      "company": "Delta",
+      "updated": "2026-01-01T00:00:00",
+      "id": 555
+    },
+    { "title": "no id" }
+  ]
+}

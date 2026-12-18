@@ -1,0 +1,8 @@
+[
+  { "id": "a1b2c3d4-0000-1111-2222-333344445555", "text": "Backend Engineer I", "createdAt": 1765900800000,
+    "hostedUrl": "https://jobs.lever.co/beta/a1b2c3d4-0000-1111-2222-333344445555", "workplaceType": "hybrid",
+    "categories": { "location": "Gurgaon", "team": "Platform", "commitment": "Full-time", "allLocations": ["Gurgaon"] },
+    "descriptionPlain": "Build payment APIs.", "lists": [{ "text": "Requirements", "content": "<li>Go or Java</li>" }] },
+  { "id": "ffff0000-0000-1111-2222-333344445555", "text": "Engineering Manager", "createdAt": 1765900800000,
+    "hostedUrl": "https://jobs.lever.co/beta/ffff", "categories": { "location": "Pune" } }
+]

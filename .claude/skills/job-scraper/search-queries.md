@@ -10,16 +10,33 @@ The `site:` query templates in this file are the **WebSearch fallback** — for 
 
 **Language scope:** write every query category in every language listed in your CLAUDE.md Languages table (typically 1-2, sometimes more). A posting requiring a language you have *not* declared, as a job condition, is excluded before scoring; a posting requiring a *higher level* than you declared in a language you *do* work in is flagged for your own judgment, not excluded — see `04-job-evaluation.md`'s Language Gate, the single source of truth for this rule. Translate each category's keywords rather than machine-translating word-for-word (e.g. "Frontend Developer" -> "Desarrollador Frontend", not a literal word-for-word translation) if you work in more than one language.
 
-## Search Sites
+## Search Sites (India)
 
-Primary (your market's job boards - scaffold one with `/add-portal`):
-- **[YOUR_JOB_BOARD]** - your market's largest general job board
-- **linkedin.com/jobs** - LinkedIn job listings (filter: [YOUR_COUNTRY] / [YOUR_CITY]); also covered by the community `linkedin-search` CLI once installed
-- **[YOUR_INDUSTRY_JOB_BOARD]** - a niche/industry board for your field (optional)
-- **[YOUR_ADDITIONAL_JOB_BOARD]** - another major board for your market (optional)
+Portal CLIs installed in this fork (run automatically by `/scrape`):
+- **adzuna-in-search** - Adzuna India API, broad aggregator (needs `ADZUNA_APP_ID` + `ADZUNA_API_TOKEN`)
+- **jooble-in-search** - Jooble API, aggregates Naukri, Indeed, Shine and company sites (needs `JOOBLE_API_TOKEN`)
+- **careers-in-search** - company career boards (Greenhouse, Lever, Ashby) from its `companies.json`, no key
+- **linkedin-search** - LinkedIn public listings; pass an Indian place to `--location`, e.g. `"Bengaluru, Karnataka, India"` or `"India"`
+
+A portal whose key is not set exits with `MISSING_CREDENTIALS`; `/scrape` logs it and carries on with the others.
+
+India boards with no CLI, searched through WebSearch only (their robots.txt or terms rule out a scraper, or they need a login):
+- **internshala.com** - internships and fresher jobs
+- **naukri.com** - the largest Indian board (Jooble already aggregates much of it)
+- **wellfound.com**, **cutshort.io**, **instahyre.com** - startup roles
 
 Secondary (company career pages via Google):
-- Direct Google searches with `site:` filters for known target companies
+- Direct Google searches with `site:` filters for target companies not on Greenhouse, Lever or Ashby
+
+### India WebSearch-only block (fallback, add to each priority as needed)
+
+```
+site:internshala.com/internship "[YOUR_PRIMARY_JOB_TITLE_1]"
+site:internshala.com/job "[YOUR_PRIMARY_JOB_TITLE_1]" fresher
+site:naukri.com "[YOUR_PRIMARY_JOB_TITLE_1]" fresher [YOUR_CITY]
+site:wellfound.com/jobs "[YOUR_PRIMARY_JOB_TITLE_1]" India
+site:cutshort.io "[YOUR_PRIMARY_JOB_TITLE_1]"
+```
 
 ## Query Categories
 

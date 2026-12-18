@@ -1,0 +1,32 @@
+{
+  "__CLASS__": "Adzuna::API::Response::JobSearchResults",
+  "count": 1342,
+  "mean": 612000,
+  "results": [
+    {
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "id": "5012345678",
+      "title": "Junior <strong>Python</strong> Developer",
+      "description": "We are hiring a junior Python developer in Bengaluru &amp; you will build APIs\u200B...",
+      "created": "2026-12-15T09:12:44Z",
+      "redirect_url": "https://www.adzuna.in/land/ad/5012345678?se=abc&utm_medium=api&v=XYZ",
+      "company": { "__CLASS__": "Adzuna::API::Response::Company", "display_name": "Acme Tech Pvt Ltd" },
+      "location": { "__CLASS__": "Adzuna::API::Response::Location", "display_name": "Bengaluru, Karnataka", "area": ["India", "Karnataka", "Bengaluru"] },
+      "salary_min": 400000, "salary_max": 600000, "salary_is_predicted": "0",
+      "contract_time": "full_time",
+      "category": { "__CLASS__": "Adzuna::API::Response::Category", "label": "IT Jobs", "tag": "it-jobs" }
+    },
+    {
+      "id": "5012345679",
+      "title": "Data Analyst Intern",
+      "description": "Internship",
+      "created": "2026-10-01T00:00:00Z",
+      "redirect_url": "https://www.adzuna.in/land/ad/5012345679?se=def",
+      "company": { "display_name": "Beta Analytics" },
+      "location": { "display_name": "Pune, Maharashtra" },
+      "salary_min": 180000, "salary_is_predicted": "1"
+    },
+    { "id": "5012345678", "title": "duplicate of first" },
+    { "title": "no id - must be skipped" }
+  ]
+}

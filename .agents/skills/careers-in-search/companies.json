@@ -1,0 +1,29 @@
+{
+  "_readme": "Companies whose career boards careers-in-search reads. Add your own: find the company's careers page, and if its job links point to boards.greenhouse.io/<slug>, job-boards.greenhouse.io/<slug>, jobs.lever.co/<slug> or jobs.ashbyhq.com/<slug>, add {name, ats, slug, tags}. Run `bun run .agents/skills/careers-in-search/cli/src/cli.ts check --format table` after editing: it lists boards that 404 (wrong slug, or the company moved ATS) so you can fix or remove them. This starter list was written without live access and has NOT been checked yet.",
+  "companies": [
+    { "name": "Razorpay", "ats": "greenhouse", "slug": "razorpaysoftwareprivatelimited", "tags": ["fintech", "india-hq"] },
+    { "name": "Postman", "ats": "greenhouse", "slug": "postman", "tags": ["devtools", "india-hq"] },
+    { "name": "PhonePe", "ats": "greenhouse", "slug": "phonepe", "tags": ["fintech", "india-hq"] },
+    { "name": "BrowserStack", "ats": "greenhouse", "slug": "browserstack", "tags": ["devtools", "india-hq"] },
+    { "name": "Druva", "ats": "greenhouse", "slug": "druva", "tags": ["saas", "india-hq"] },
+    { "name": "HackerRank", "ats": "greenhouse", "slug": "hackerrank", "tags": ["devtools"] },
+    { "name": "Groww", "ats": "greenhouse", "slug": "groww", "tags": ["fintech", "india-hq"] },
+    { "name": "Databricks", "ats": "greenhouse", "slug": "databricks", "tags": ["data", "global"] },
+    { "name": "Stripe", "ats": "greenhouse", "slug": "stripe", "tags": ["fintech", "global"] },
+    { "name": "MongoDB", "ats": "greenhouse", "slug": "mongodb", "tags": ["data", "global"] },
+    { "name": "Okta", "ats": "greenhouse", "slug": "okta", "tags": ["security", "global"] },
+    { "name": "Twilio", "ats": "greenhouse", "slug": "twilio", "tags": ["saas", "global"] },
+    { "name": "Cloudflare", "ats": "greenhouse", "slug": "cloudflare", "tags": ["infra", "global"] },
+    { "name": "Elastic", "ats": "greenhouse", "slug": "elastic", "tags": ["data", "global"] },
+    { "name": "GitLab", "ats": "greenhouse", "slug": "gitlab", "tags": ["devtools", "global", "remote"] },
+    { "name": "CRED", "ats": "lever", "slug": "cred", "tags": ["fintech", "india-hq"] },
+    { "name": "Meesho", "ats": "lever", "slug": "meesho", "tags": ["ecommerce", "india-hq"] },
+    { "name": "Zeta", "ats": "lever", "slug": "zeta", "tags": ["fintech", "india-hq"] },
+    { "name": "Jupiter", "ats": "lever", "slug": "jupiter", "tags": ["fintech", "india-hq"] },
+    { "name": "Plivo", "ats": "lever", "slug": "plivo", "tags": ["saas", "india-hq"] },
+    { "name": "Atlan", "ats": "ashby", "slug": "atlan", "tags": ["data", "india-hq"] },
+    { "name": "Sarvam AI", "ats": "ashby", "slug": "sarvam", "tags": ["ai", "india-hq"] },
+    { "name": "Rippling", "ats": "ashby", "slug": "rippling", "tags": ["saas", "global"] },
+    { "name": "Notion", "ats": "ashby", "slug": "notion", "tags": ["saas", "global"] }
+  ]
+}
